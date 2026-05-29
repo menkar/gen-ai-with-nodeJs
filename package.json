@@ -17,7 +17,9 @@
   "scripts": {
     "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "basic": "node src/basic.js"
+    "basic": "node src/basic.js",
+    "instruction": "node src/instruction.js",
+    "roles": "node src/roles.js"
   },
   "dependencies": {
     "dotenv": "^17.4.2",
