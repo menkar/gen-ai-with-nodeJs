@@ -19,11 +19,14 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "basic": "node src/basic.js",
     "instruction": "node src/instruction.js",
-    "roles": "node src/roles.js"
+    "roles": "node src/roles.js",
+    "token": "node src/token.js",
+    "optParams": "node src/optional-params.js"
   },
   "dependencies": {
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "openai": "^6.39.0"
+    "openai": "^6.39.0",
+    "tiktoken": "^1.0.22"
   }
 }
