@@ -21,7 +21,9 @@
     "instruction": "node src/instruction.js",
     "roles": "node src/roles.js",
     "token": "node src/token.js",
-    "optParams": "node src/optional-params.js"
+    "optParams": "node src/optional-params.js",
+    "chat": "node src/basic-chat-with-terminal.js",
+    "chat-context": "node src/chat-with-context.js"
   },
   "dependencies": {
     "dotenv": "^17.4.2",
