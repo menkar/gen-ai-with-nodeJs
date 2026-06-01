@@ -23,7 +23,8 @@
     "token": "node src/token.js",
     "optParams": "node src/optional-params.js",
     "chat": "node src/basic-chat-with-terminal.js",
-    "chat-context": "node src/chat-with-context.js"
+    "chat-context": "node src/chat-with-context.js",
+    "img": "node src/imageGeneration.js"
   },
   "dependencies": {
     "dotenv": "^17.4.2",
